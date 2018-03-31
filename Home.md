@@ -1,6 +1,11 @@
 # pwtools wiki for Torn City
 Various tools and other bits and pieces for [Torn City](https://torn.com/), a "text based" browser RPG game by [Chedburn Networks LTD](http://chedburn.net/), development based in the UK.
 
+
+## FightClub - Userscript
+For those who don't want to micro manage their list profiles, or want a fight button for other profiles as well as **RApest** profiles. **RApest** compatible.
+
+
 ## RApest (ReAttack Pest) - Userscript
 Allows, after _mugging_, to add the profile to either the Friendslist or Blacklist. If the edited comment contains **ATM** then when that list is shown, and their status is "OK", then a button hot-linked to attack will be shown. If the "edit" text field _begins_ with **ATM** then the profiles will listed alpha-numerically, with smaller numbers "space" padding should be added to the left, before the number.
 
@@ -11,10 +16,6 @@ For "Fair Fight" _ReChain_ button usage, the "edit" text field must contain **FF
 Profiles should be removed completely (deleted button) from the Friends/Black list when both **ATM** _and_ **FF:** reference values are "too far" from there actual values. To remove a _ReChain button_ simply remove the **FF: n** content from the "edit" text field, and from your "Fair Fight x3.00 Chain Attack List" (if you maintain one). To remove an _ATM button_ simply remove the **ATM - n** content from the "edit" text field. Remember, only use **_LEAVE_** while chaining, even from "Use ATM" attack buttons.
 
 "edit" text field content has enough room to contain both **ATM - n** _and_ **FF: n** content, plus other useful text, eg "ATM - 110K limit Hard FF: 4.10". Profiles will be ordered alpha numerically according to the contents of the "edit" text field, from left to right, so if "ATM - 110K limit " were removed in the previous example, "Hard" would dictate its position in the profile list, not "FF: 4.10". Remember that "space" padding allows proper ordering of numbers, eg " 4.10" comes before "14.10", but "4.10" will come after.
-
-
-## FightClub - Userscript
-For those who don't want to micro manage their list profiles, or want a fight button for other profiles as well as **RApest** profiles. **RApest** compatible.
 
 
 ## RApest (ReAssault Pest) - Extension
