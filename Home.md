@@ -5,6 +5,8 @@ Various tools and other bits and pieces for [Torn City](https://torn.com/), a "t
 ## FightClub - Userscript
 For those who don't want to micro manage their list profiles, or want a fight button for other profiles as well as **RApest** profiles. **RApest** compatible.
 
+![FightClub attack icon (FF:)](https://paulwratt.github.io/torn-city-pwtools/imgs/friends-list-fightclub.png)
+![RApest attack icon (ATM)](https://paulwratt.github.io/torn-city-pwtools/imgs/friends-list-rapest.png)
 
 ## RApest (ReAttack Pest) - Userscript
 Allows, after _mugging_, to add the profile to either the Friendslist or Blacklist. If the edited comment contains **ATM** then when that list is shown, and their status is "OK", then a button hot-linked to attack will be shown. If the "edit" text field _begins_ with **ATM** then the profiles will listed alpha-numerically, with smaller numbers "space" padding should be added to the left, before the number.
