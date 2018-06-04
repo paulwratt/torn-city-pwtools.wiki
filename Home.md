@@ -26,7 +26,7 @@ Profiles should be removed completely (deleted button) from the Friends/Black li
 
 ## Generic Torn City Object - Include or base script
 (when finished) will create a object at the "document" level called **tc** containing short name versions of all user data in page (_without need for API key_) and _optionally_ **tornCity** long name version of the same thing.
-the idea is to be able to have a generic "tc" object available to any script as an include or be able to use code as base for ur own script.
+the idea is to be able to have a generic "tc" object available to any script as an include, or be able to use the code as base for your own script.
 
 
 ## RApest (ReAssault Pest) - Extension
