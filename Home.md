@@ -20,11 +20,11 @@ Profiles should be removed completely (deleted button) from the Friends/Black li
 "edit" text field content has enough room to contain both **ATM - n** _and_ **FF: n** content, plus other useful text, eg "ATM - 110K limit Hard FF: 4.10". Profiles will be ordered alpha numerically according to the contents of the "edit" text field, from left to right, so if "ATM - 110K limit " were removed in the previous example, "Hard" would dictate its position in the profile list, not "FF: 4.10". Remember that "space" padding allows proper ordering of numbers, eg " 4.10" comes before "14.10", but "4.10" will come after.
 
 
-##  DarkTheme (UserScript)
+##  DarkTheme - UserScript
 ![Torn Home - DarkTheme](https://paulwratt.github.io/torn-city-pwtools/imgs/darktheme-home-thumb.png)
 
 
-## Generic Torn City Object (include or base script)
+## Generic Torn City Object - Include or base script
 (when finished) will create a object at the "document" level called **tc** containing short name versions of all user data in page (_without need for API key_) _and_ _optionally_ **tornCity** long name version of the same thing.
 the idea is to be able to have a generic "tc" object available to any script as an include or be able to use code as base for ur own script.
 
