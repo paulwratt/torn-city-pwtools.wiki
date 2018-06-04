@@ -23,5 +23,11 @@ Profiles should be removed completely (deleted button) from the Friends/Black li
 ##  DarkTheme (UserScript)
 ![Torn Home - DarkTheme](https://paulwratt.github.io/torn-city-pwtools/imgs/darktheme-home-thumb.png)
 
+
+## Generic Torn City Object (include or base script)
+(when finished) will create a object at the "document" level called **tc** containing short name versions of all user data in page (_without need for API key_) _and_ _optionally_ **tornCity** long name version of the same thing.
+the idea is to be able to have a generic "tc" object available to any script as an include or be able to use code as base for ur own script.
+
+
 ## RApest (ReAssault Pest) - Extension
 Provides an in-game list of previous attacks via Torn API, hot-link profiles to attack page. Also allows export to external url, an attack log, and if in a faction, "respect value" and "fair fight" multiplier information. Require user have access to a PHP server. (unfinished at this time)
